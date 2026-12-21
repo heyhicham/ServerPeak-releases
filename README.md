@@ -9,7 +9,7 @@ repository; it holds only the signed release files.
 On a fresh Ubuntu 24.04 or 26.04 server (amd64 or arm64), as root or with sudo:
 
 ```sh
-curl -fsSL https://cloud.peakuse.com/install | sudo bash
+curl -fsSL https://peakuse.com/server | sudo bash
 ```
 
 It asks before it changes anything, then prints the address to open and a setup code. In the
@@ -18,7 +18,7 @@ browser you choose the panel's domain and create your admin passkey.
 For scripts, with no questions:
 
 ```sh
-curl -fsSL https://cloud.peakuse.com/install | sudo bash -s -- --yes
+curl -fsSL https://peakuse.com/server | sudo bash -s -- --yes
 ```
 
 The short link redirects to the latest `install.sh` here, which works the same way:
